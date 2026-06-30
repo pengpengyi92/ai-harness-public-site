@@ -84,6 +84,14 @@ Recommended options:
 
 The site is configured for static export through `next.config.js`.
 
+## Copyright
+
+© 2026 Pengyi Peng. All rights reserved.
+
+Original concept, architecture, writing, and implementation by Pengyi Peng.
+
+Unauthorized copying, scraping, redistribution, or derivative use without attribution is prohibited.
+
 ## Future Work
 
 - Add public notes pages for DeepSeek Harness Thesis.
